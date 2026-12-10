@@ -259,7 +259,7 @@ export default function AurumEstatesEsettanulmany() {
             <div className="mx-auto max-w-5xl">
               <Label>AMIT MÉRTÜNK</Label>
               <h2 className="font-display mt-3 max-w-3xl text-3xl leading-[1.15] sm:text-5xl">CSAK AZ, AMI TÉNYLEG MÉRHETŐ.</h2>
-              <ul className="mt-10 grid gap-4 sm:grid-cols-3">
+              <ul className="mt-10 grid gap-4 sm:grid-cols-2">
                 <li className="rounded-3xl border border-black/10 bg-white p-6">
                   <p className="font-display text-5xl text-accent">11/15</p>
                   <p className="mt-2 text-sm leading-relaxed text-[#4a4a4a]">
@@ -270,12 +270,6 @@ export default function AurumEstatesEsettanulmany() {
                 <li className="rounded-3xl border border-black/10 bg-white p-6">
                   <p className="font-display text-5xl text-accent">3×100</p>
                   <p className="mt-2 text-sm leading-relaxed text-[#4a4a4a]">Lighthouse-pontszám a kisegítő lehetőségekre, az ajánlott gyakorlatokra és a SEO-ra, mind a négy oldalon, mobilon és asztalin is (2026. december 10.). Az asztali teljesítmény 96–99 pont.</p>
-                </li>
-                <li className="rounded-3xl border border-black/10 bg-white p-6">
-                  <p className="font-display text-5xl text-accent">1 hét</p>
-                  <p className="mt-2 text-sm leading-relaxed text-[#4a4a4a]">
-                    Az éles indulást követő héten megérkezett az első valódi ajánlatkérés az űrlapon keresztül.
-                  </p>
                 </li>
               </ul>
               <p className="mt-8 max-w-3xl text-sm leading-relaxed text-[#5a5a5a]">
